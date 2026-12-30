@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cofrinho">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="icon" href="icone.png">
+<title>Planejador financeiro</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-in">
+    <div class="mes" role="group" aria-label="Mês exibido">
+      <button class="ic" data-acao="mes-ant" aria-label="Mês anterior">‹</button>
+      <h1 id="mesTitulo"></h1>
+      <button class="ic" data-acao="mes-prox" aria-label="Próximo mês">›</button>
+    </div>
+    <nav id="nav" aria-label="Seções">
+      <button data-aba="inicio"><span aria-hidden="true">🏠</span>Início</button>
+      <button data-aba="gastos"><span aria-hidden="true">🧾</span>Gastos</button>
+      <button data-aba="areas"><span aria-hidden="true">🫙</span>Áreas</button>
+      <button data-aba="poupanca"><span aria-hidden="true">🐷</span>Poupança</button>
+      <button data-aba="importar"><span aria-hidden="true">📥</span>Importar</button>
+    </nav>
+    <button class="btn pri" data-acao="novo-gasto">+ Gasto</button>
+  </div>
+</header>
+<div id="alerta" class="alerta" role="alert" hidden></div>
+<main id="app"></main>
+<dialog id="dlg"></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="dica" class="dica" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
